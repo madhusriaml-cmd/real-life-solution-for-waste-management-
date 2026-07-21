@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<title>Report</title>
+</head>
+
+<body>
+
+<h2>Waste Complaint</h2>
+
+<form method="POST">
+
+Name<br>
+<input type="text" name="name" required><br><br>
+
+Location<br>
+<input type="text" name="location" required><br><br>
+
+Waste Type<br>
+
+<select name="waste">
+<option>Plastic</option>
+<option>Food</option>
+<option>Paper</option>
+<option>Electronic</option>
+</select>
+
+<br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>

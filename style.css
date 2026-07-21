@@ -1,0 +1,118 @@
+/* General Page Style */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+
+h1, h2 {
+    text-align: center;
+    color: #2E8B57;
+}
+
+/* Form */
+
+form {
+    width: 350px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+input[type=text],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Button */
+
+input[type=submit] {
+    width: 100%;
+    background: #2E8B57;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background: #228B22;
+}
+
+/* Home Page Links */
+
+a {
+    display: block;
+    width: 220px;
+    margin: 15px auto;
+    text-align: center;
+    text-decoration: none;
+    background: #2E8B57;
+    color: white;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+a:hover {
+    background: #228B22;
+}
+
+/* Table */
+
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+table th {
+    background: #2E8B57;
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    padding: 10px;
+    text-align: center;
+}
+
+table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+table tr:hover {
+    background: #dff5e1;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    form {
+        width: 90%;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    a {
+        width: 80%;
+    }
+}
